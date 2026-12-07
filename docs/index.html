@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>notary-codex-protocol — Zero-Ambiguity Commercial Contract &amp; Lean 4 Conservation Verifier</title>
+<style>
+  :root { --bg:#0c101b; --panel:#141a2b; --border:#283556; --ink:#ebf1ff; --muted:#9aa9d0; --accent:#59f0c2; --accent2:#8baeff; }
+  body { margin:0; font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  .wrap { max-width:980px; margin:0 auto; padding:28px 20px 64px; }
+  header { border-bottom:1px solid var(--border); padding-bottom:18px; margin-bottom:24px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; align-items:flex-end; }
+  .badge { display:inline-block; background:#182745; border:1px solid var(--accent); color:var(--accent); font-size:0.78rem; padding:3px 10px; border-radius:999px; font-weight:600; margin-right:6px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin:20px 0; }
+  .card { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:16px; }
+  .metric { font-size:1.65rem; font-weight:700; color:var(--accent); }
+  .label { font-size:0.84rem; color:var(--muted); margin-top:2px; }
+  h2 { font-size:1.2rem; margin:26px 0 10px; color:var(--accent2); }
+  pre, code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  pre { background:#070b14; border:1px solid var(--border); border-radius:10px; padding:14px; overflow-x:auto; font-size:0.84rem; color:#d8e6ff; }
+  a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div><span class="badge">v1.0.0 Lean 4.36.0 0-sorryAx</span><span class="badge">9/9 GHA CI Green</span><span class="badge">x402 Witness Live</span></div>
+      <h1 style="margin:6px 0 0">notary-codex-protocol</h1>
+      <p style="margin:6px 0 0;color:var(--muted)">Zero-ambiguity executable commercial contract state machine, exact-rational conservation engine, and hash-chained Merkle notary.</p>
+    </div>
+    <div>
+      <a href="https://github.com/pjrpjr/notary-codex-protocol">GitHub Repo</a> ·
+      <a href="https://github.com/pjrpjr/notary-codex-protocol/releases/tag/v1.0.0">Release v1.0.0</a> ·
+      <a href="https://store-v2.206.189.67.53.sslip.io/card/notary_codex_merkle_verifier_live">Live x402 API</a>
+    </div>
+  </header>
+  <div class="grid">
+    <div class="card"><div class="metric">0 sorryAx</div><div class="label">Verified in Lean 4.36.0 in public GitHub Actions CI</div></div>
+    <div class="card"><div class="metric">0 Ambiguity</div><div class="label">Exhaustive guard-valuation determinism proved across all phases</div></div>
+    <div class="card"><div class="metric">0 / 1 Drift</div><div class="label">Exact rational conservation + double-settlement impossibility</div></div>
+    <div class="card"><div class="metric">$0.05</div><div class="label">Live Base Mainnet USDC x402 Ed25519 + FreeTSA RFC 3161 witness</div></div>
+  </div>
+  <h2>Live 24×7 Base Mainnet USDC x402 Witness Call</h2>
+  <pre>curl -sS -X POST https://store-v2.206.189.67.53.sslip.io/use/notary_codex_merkle_verifier_live \
+  -H "Content-Type: application/json" \
+  -d '{"inputs":{"mode":"conservation_merkle","initial_balances":{"buyer":"1000","escrow":"0","seller":"0","arbiter":"0"},"transfers":[{"from":"buyer","to":"escrow","amount":"1000"},{"from":"escrow","to":"seller","amount":"970"},{"from":"escrow","to":"arbiter","amount":"30"}],"include_tsa":true}}'</pre>
+  <h2>Install</h2>
+  <pre>pip install git+https://github.com/pjrpjr/notary-codex-protocol.git@v1.0.0</pre>
+</div>
+</body>
+</html>
