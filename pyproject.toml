@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notary-codex-protocol"
+version = "1.0.0"
+description = "Zero-dependency, formally unambiguous executable commercial contract DSL, total deterministic automated arbitration protocol stack, exact-rational conservation engine, and Lean 4.36.0 machine-checked proofs."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "pjrpjr"}]
+keywords = ["formal-verification", "lean4", "smart-contracts", "arbitration", "exact-arithmetic", "state-machine", "merkle-tree", "zero-ambiguity"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/pjrpjr/notary-codex-protocol"
+Repository = "https://github.com/pjrpjr/notary-codex-protocol"
+Issues = "https://github.com/pjrpjr/notary-codex-protocol/issues"
+
+[project.scripts]
+notary-codex = "notary_codex.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
